@@ -1,19 +1,19 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "Como usuario de SauceDemo
   Quiero poder iniciar sesión
-  Para acceder al inventario de productos","375","Inicios de sesión fallidos con múltiples validaciones","","2026-11-29","passed","2026-11-29","","","",""
+  Para acceder al inventario de productos","368","Inicios de sesión fallidos con múltiples validaciones","","2026-11-30","passed","2026-11-30","","","",""
+"Como usuario de SauceDemo
+  Quiero poder iniciar sesión
+  Para acceder al inventario de productos","354","Inicios de sesión fallidos con múltiples validaciones","","2026-11-30","passed","2026-11-30","","","",""
+"Como usuario de SauceDemo
+  Quiero poder iniciar sesión
+  Para acceder al inventario de productos","346","Login fallido con usuario bloqueado","","2026-11-30","passed","2026-11-30","","","",""
+"Como usuario de SauceDemo
+  Quiero poder iniciar sesión
+  Para acceder al inventario de productos","385","Login exitoso con usuario estándar","","2026-11-30","failed","2026-11-30","","","",""
+"Como usuario de SauceDemo
+  Quiero poder iniciar sesión
+  Para acceder al inventario de productos","377","Inicios de sesión fallidos con múltiples validaciones","","2026-11-30","passed","2026-11-30","","","",""
 "Como cliente autenticado
   Quiero agregar productos al carrito y completar la compra
-  Para adquirir los productos deseados","937","Flujo E2E - Agregar producto y completar compra","","2026-11-29","failed","2026-11-29","","","",""
-"Como usuario de SauceDemo
-  Quiero poder iniciar sesión
-  Para acceder al inventario de productos","386","Inicios de sesión fallidos con múltiples validaciones","","2026-11-29","passed","2026-11-29","","","",""
-"Como usuario de SauceDemo
-  Quiero poder iniciar sesión
-  Para acceder al inventario de productos","364","Inicios de sesión fallidos con múltiples validaciones","","2026-11-29","passed","2026-11-29","","","",""
-"Como usuario de SauceDemo
-  Quiero poder iniciar sesión
-  Para acceder al inventario de productos","562","Login exitoso con usuario estándar","","2026-11-29","failed","2026-11-29","","","",""
-"Como usuario de SauceDemo
-  Quiero poder iniciar sesión
-  Para acceder al inventario de productos","370","Login fallido con usuario bloqueado","","2026-11-29","passed","2026-11-29","","","",""
+  Para adquirir los productos deseados","649","Flujo E2E - Agregar producto y completar compra","","2026-11-30","failed","2026-11-30","","","",""
