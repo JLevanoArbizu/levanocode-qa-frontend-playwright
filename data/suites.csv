@@ -1,19 +1,19 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Como usuario de SauceDemo
+  Quiero poder iniciar sesión
+  Para acceder al inventario de productos","318","Inicios de sesión fallidos con múltiples validaciones","","2026-12-16","passed","2026-12-16","","","",""
+"Como usuario de SauceDemo
+  Quiero poder iniciar sesión
+  Para acceder al inventario de productos","335","Login fallido con usuario bloqueado","","2026-12-16","passed","2026-12-16","","","",""
 "Como cliente autenticado
   Quiero agregar productos al carrito y completar la compra
-  Para adquirir los productos deseados","670","Flujo E2E - Agregar producto y completar compra","","2026-12-15","failed","2026-12-15","","","",""
+  Para adquirir los productos deseados","506","Flujo E2E - Agregar producto y completar compra","","2026-12-16","failed","2026-12-16","","","",""
 "Como usuario de SauceDemo
   Quiero poder iniciar sesión
-  Para acceder al inventario de productos","379","Login fallido con usuario bloqueado","","2026-12-15","passed","2026-12-15","","","",""
+  Para acceder al inventario de productos","332","Inicios de sesión fallidos con múltiples validaciones","","2026-12-16","passed","2026-12-16","","","",""
 "Como usuario de SauceDemo
   Quiero poder iniciar sesión
-  Para acceder al inventario de productos","424","Login exitoso con usuario estándar","","2026-12-15","failed","2026-12-15","","","",""
+  Para acceder al inventario de productos","333","Inicios de sesión fallidos con múltiples validaciones","","2026-12-16","passed","2026-12-16","","","",""
 "Como usuario de SauceDemo
   Quiero poder iniciar sesión
-  Para acceder al inventario de productos","393","Inicios de sesión fallidos con múltiples validaciones","","2026-12-15","passed","2026-12-15","","","",""
-"Como usuario de SauceDemo
-  Quiero poder iniciar sesión
-  Para acceder al inventario de productos","489","Inicios de sesión fallidos con múltiples validaciones","","2026-12-15","passed","2026-12-15","","","",""
-"Como usuario de SauceDemo
-  Quiero poder iniciar sesión
-  Para acceder al inventario de productos","383","Inicios de sesión fallidos con múltiples validaciones","","2026-12-15","passed","2026-12-15","","","",""
+  Para acceder al inventario de productos","343","Login exitoso con usuario estándar","","2026-12-16","failed","2026-12-16","","","",""
